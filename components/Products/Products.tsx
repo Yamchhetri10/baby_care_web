@@ -9,8 +9,8 @@ const id=[1,2,3,4,5,6,7,8];
     step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
-    image:fetch(`http://192,168.100.118:8000/api/products/${id[0]}`).then(res=>res.json()).then(data=>data.image),
-  },
+    image: "/images/products1.jpg",//fetch(`http://192,168.100.118:8000/api/products/${id[0]}`).then(res=>res.json()).then(data=>data.image),
+   },
   {
     id: 2,
     name: "Farex Instant Formula Milk",

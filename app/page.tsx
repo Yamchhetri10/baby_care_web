@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar/Navbar";
 import Hero from "@/components/Hero/Hero";
 import Category from "@/components/Category/Category";
 import Products from "@/components/Products/Products";
+import Testimonial from "@/components/Products/testionomial";
 
 
 
@@ -18,6 +19,8 @@ export default function Home() {
       <Hero />
       <Category />
       <Products/>
+      <Testimonial/>
+      
       
       
 
