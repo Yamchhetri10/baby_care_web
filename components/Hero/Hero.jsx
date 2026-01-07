@@ -15,6 +15,8 @@ export default function Hero() {
           className="object-center object-scroll"
 
           
+
+          
         />
       </div>
     </section>

@@ -1,20 +1,20 @@
 
-import image from "next/image";
+import Image from "next/image";
 
 const id=[1,2,3,4,5,6,7,8];
  const products = [
   {
     id: id[0],
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
-    image: "/images/products1.jpg",//fetch(`http://192,168.100.118:8000/api/products/${id[0]}`).then(res=>res.json()).then(data=>data.image),
+    image: "/images/products1.jpg",
    },
   {
     id: 2,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -22,7 +22,7 @@ const id=[1,2,3,4,5,6,7,8];
   {
     id: 3,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -30,7 +30,7 @@ const id=[1,2,3,4,5,6,7,8];
   {
     id: 4,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -39,7 +39,7 @@ const id=[1,2,3,4,5,6,7,8];
    {
     id:5,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -47,7 +47,7 @@ const id=[1,2,3,4,5,6,7,8];
   {
     id: 6,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -55,7 +55,7 @@ const id=[1,2,3,4,5,6,7,8];
   {
     id: 7,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -63,7 +63,7 @@ const id=[1,2,3,4,5,6,7,8];
   {
     id: 8,
     name: "Farex Instant Formula Milk",
-    step: "Step - 1",
+    // step: "Step - 1",
     oldPrice: 1600,
     price: 1200,
     image: "/images/products1.jpg",
@@ -73,7 +73,7 @@ const id=[1,2,3,4,5,6,7,8];
 export default function Products() {
   return (
     <section className="py-12 px-4 bg-white">
-      <h2 className="text-2xl font-bold text-center mb-8 text-gray-800">
+      <h2 className="text-2xl font-bold text-center mb-8 text-gray-800  hover:text-gray-600 transition-colors duration-300">
         LATEST IN STORE
       </h2>
 
@@ -92,9 +92,9 @@ export default function Products() {
               {product.name}
             </h3>
 
-            <p className="text-sm text-gray-500 bg-gray-100 p-1 rounded ">
+            {/* <p className="text-sm text-gray-500 bg-gray-100 p-1 rounded ">
               {product.step}
-            </p>
+            </p> */}
 
             <p className=" mt-2 text-black">
               Price:{" "}
